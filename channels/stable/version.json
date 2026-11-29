@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.13",
-    "buildNumber":  330,
-    "versionBadge":  "v4.0.13 • Build 330",
+    "version":  "v4.0.14",
+    "buildNumber":  331,
+    "versionBadge":  "v4.0.14 • Build 331",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-11-29T02:34:41+07:00",
-    "sha256":  "6daebb5574eb2dc46a6640f4c13faacb71f48cfcadb9d59f33c5892fe7b31606",
-    "sizeBytes":  1965056,
+    "releaseDate":  "2026-11-29T23:00:31+07:00",
+    "sha256":  "84f5b6f9cc35866c19da6f1427dba11d36f970288c692c860d40bbe0b81f8ba7",
+    "sizeBytes":  1973248,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.13 (Build 330): Hidden SW_HIDE FieldTrash wake/toast + P0 proxy dead-loop/bridge-boot/SOCKS5 diag + anti-self-kick duplicate-login hardening (WS-safe reloads, live submit cooldowns, multilingual other-server detection, 220ms overlay cache fix \u0026 Watchdog guard)."
+    "notes":  "v4.0.14 (Build 331): Chuan P di chuyen noi map, chong tut 10 FPS \u0026 giam 80% wakeup JS, khoa Affinity Dual-Socket/Win10-1511-22H2-Win11, va dong bo chuan 4 sub-tab Thu thap Auto-Hunt (dat mau/nhat do) + Mau luu san 1-Click All-Tab."
 }
