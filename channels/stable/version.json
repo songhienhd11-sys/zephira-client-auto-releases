@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.14",
-    "buildNumber":  331,
-    "versionBadge":  "v4.0.14 • Build 331",
+    "version":  "v4.0.15",
+    "buildNumber":  332,
+    "versionBadge":  "v4.0.15 • Build 332",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-11-29T23:00:31+07:00",
-    "sha256":  "84f5b6f9cc35866c19da6f1427dba11d36f970288c692c860d40bbe0b81f8ba7",
-    "sizeBytes":  1973248,
+    "releaseDate":  "2026-11-30T14:31:38+07:00",
+    "sha256":  "b4f9b52cf5b6f0463dc46a3788adad2bc1fb0822d6ebe398cf021f4a6a8e0e09",
+    "sizeBytes":  1977344,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.14 (Build 331): Chuan P di chuyen noi map, chong tut 10 FPS \u0026 giam 80% wakeup JS, khoa Affinity Dual-Socket/Win10-1511-22H2-Win11, va dong bo chuan 4 sub-tab Thu thap Auto-Hunt (dat mau/nhat do) + Mau luu san 1-Click All-Tab."
+    "notes":  "v4.0.15 (Build 332): Khoi phuc SW_HIDE nhe (bo 4 co chong throttle + bo ep 30 FPS nen + FocusEmulation dung tab), dap bao RetryingUnstick (nguong \u003e=240u theo HuntRadius + backoff), va 3 ban va Core Xanh BI108 / xa sach ItemDus / ban do nhanh."
 }
