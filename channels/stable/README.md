@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.17 • Build 334`)
+# ZephiraClientAuto - `stable` (`v4.0.18 • Build 340`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.17-b334`
-- **Asset Setup 1-Click (1.91 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.17-b334](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.17-b334/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2000384 bytes
-- **SHA-256 Setup:** `d82e81ce3be7310fcdaedb5cfc9063bd2909da8d079b96c60d25ffe5712281bc`
+- **Tag Release:** `v4.0.18-b340`
+- **Asset Setup 1-Click (1.91 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.18-b340](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.18-b340/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2000896 bytes
+- **SHA-256 Setup:** `45e308e8dfabba0b278623e76f15190bbe6413e72d1820acecbe785bb00e3e62`
 
 ## Noi dung cap nhat
-v4.0.17 (Build 334): (1) Wave A P0 Safety: dap bao 1.8s NavAbort/ShopCooldown, heartbeat worker lease chong LEASE_TTL_EXPIRED split-brain, dua callback/IO/WMI/CDP ra ngoai lock chong deadlock, WAL TentativePendingMineDrop bao ve ItemDus, khoa DPAPI fail-closed & header-only proxy auth; (2) Wave B P1 Anti-Lag 20 tab: Adaptive modelCacheMB 512-768MB + tat preloadModels >=12 tab, bo Skia/Vulkan/SwiftShader GPU roi, day Hidden Eco 15 FPS ngay khi an, adaptive stealth watchdog, background Toolhelp & async RAM trim, debounce MutationObserver, async BlackBox logger, shared-timer AttentionQueue, chan loopback SSRF 403 & teardown listener khi tat Auto; (3) Wave C Hardening: don stale sub-plan khi abort handover, bat buoc SHA-256 local updater, che tok= & %USERPROFILE% trong ZIP, on-demand Map.prototype.get tu go khi vao game, gian nhip 20 tab WS_SILENT_25S reload, va WindowsShutDown + flush log.
+v4.0.18 (Build 340): Sua dut diem loi ZCA keo nguoc acc ve diem farm sau khi da den bai (xoa PostSellReturnArrivalPending sau khi toi bai thay vi ket 56u, bao ve SavedFarmSpotReachedInVisit khi nhay alias cung map, chot spotArrivedOnStage & khong keo nguoc trong STEADY_FARM_ECO), gop tron bo toi uu Wave A+B+C.
