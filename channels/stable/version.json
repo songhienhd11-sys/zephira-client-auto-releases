@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.17",
-    "buildNumber":  334,
-    "versionBadge":  "v4.0.17 • Build 334",
+    "version":  "v4.0.18",
+    "buildNumber":  340,
+    "versionBadge":  "v4.0.18 • Build 340",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-02T03:04:32+07:00",
-    "sha256":  "d82e81ce3be7310fcdaedb5cfc9063bd2909da8d079b96c60d25ffe5712281bc",
-    "sizeBytes":  2000384,
+    "releaseDate":  "2026-12-02T04:04:30+07:00",
+    "sha256":  "45e308e8dfabba0b278623e76f15190bbe6413e72d1820acecbe785bb00e3e62",
+    "sizeBytes":  2000896,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.17 (Build 334): (1) Wave A P0 Safety: dap bao 1.8s NavAbort/ShopCooldown, heartbeat worker lease chong LEASE_TTL_EXPIRED split-brain, dua callback/IO/WMI/CDP ra ngoai lock chong deadlock, WAL TentativePendingMineDrop bao ve ItemDus, khoa DPAPI fail-closed \u0026 header-only proxy auth; (2) Wave B P1 Anti-Lag 20 tab: Adaptive modelCacheMB 512-768MB + tat preloadModels \u003e=12 tab, bo Skia/Vulkan/SwiftShader GPU roi, day Hidden Eco 15 FPS ngay khi an, adaptive stealth watchdog, background Toolhelp \u0026 async RAM trim, debounce MutationObserver, async BlackBox logger, shared-timer AttentionQueue, chan loopback SSRF 403 \u0026 teardown listener khi tat Auto; (3) Wave C Hardening: don stale sub-plan khi abort handover, bat buoc SHA-256 local updater, che tok= \u0026 %USERPROFILE% trong ZIP, on-demand Map.prototype.get tu go khi vao game, gian nhip 20 tab WS_SILENT_25S reload, va WindowsShutDown + flush log."
+    "notes":  "v4.0.18 (Build 340): Sua dut diem loi ZCA keo nguoc acc ve diem farm sau khi da den bai (xoa PostSellReturnArrivalPending sau khi toi bai thay vi ket 56u, bao ve SavedFarmSpotReachedInVisit khi nhay alias cung map, chot spotArrivedOnStage \u0026 khong keo nguoc trong STEADY_FARM_ECO), gop tron bo toi uu Wave A+B+C."
 }
