@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.16 • Build 333`)
+# ZephiraClientAuto - `stable` (`v4.0.17 • Build 334`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.16-b333`
-- **Asset Setup 1-Click (1.89 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.16-b333](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.16-b333/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 1986560 bytes
-- **SHA-256 Setup:** `4773e66fd515e60a022ddbc413c7584b4e650aa98a6d39b9b8c84fbbea76134a`
+- **Tag Release:** `v4.0.17-b334`
+- **Asset Setup 1-Click (1.91 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.17-b334](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.17-b334/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2000384 bytes
+- **SHA-256 Setup:** `d82e81ce3be7310fcdaedb5cfc9063bd2909da8d079b96c60d25ffe5712281bc`
 
 ## Noi dung cap nhat
-v4.0.16 (Build 333): (1) VeChai/Nav: NPC cung map Ruinen/Ice, siet FieldToTownRecallHardGate & SOLD_0, sua vuot cong ruin-2 150s, WALK dem Navisko giu village-1; (2) P0 Anti-Detect phan cung: WebGL/WebGPU/MediaDevices/UA-CH theo tung acc, ColdStartPreBootstrapGate 3s, UUID v4 pt.device/pt_did, Electron root PWeb\Preferences (giu nguyen FieldTrash); (3) P0 Anti-Lag: auto-unhook Map/Set.prototype + MutationObserver 0-reflow, sua watchdog rAF & passthrough 99Hz/144Hz, day Hidden Eco 15 FPS khi an on dinh, nang V8 heap 3072MB + cap modelCache >=12 tab va bo co cu UseSkiaRenderer.
+v4.0.17 (Build 334): (1) Wave A P0 Safety: dap bao 1.8s NavAbort/ShopCooldown, heartbeat worker lease chong LEASE_TTL_EXPIRED split-brain, dua callback/IO/WMI/CDP ra ngoai lock chong deadlock, WAL TentativePendingMineDrop bao ve ItemDus, khoa DPAPI fail-closed & header-only proxy auth; (2) Wave B P1 Anti-Lag 20 tab: Adaptive modelCacheMB 512-768MB + tat preloadModels >=12 tab, bo Skia/Vulkan/SwiftShader GPU roi, day Hidden Eco 15 FPS ngay khi an, adaptive stealth watchdog, background Toolhelp & async RAM trim, debounce MutationObserver, async BlackBox logger, shared-timer AttentionQueue, chan loopback SSRF 403 & teardown listener khi tat Auto; (3) Wave C Hardening: don stale sub-plan khi abort handover, bat buoc SHA-256 local updater, che tok= & %USERPROFILE% trong ZIP, on-demand Map.prototype.get tu go khi vao game, gian nhip 20 tab WS_SILENT_25S reload, va WindowsShutDown + flush log.
