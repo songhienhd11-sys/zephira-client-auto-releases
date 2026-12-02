@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.19",
-    "buildNumber":  341,
-    "versionBadge":  "v4.0.19 • Build 341",
+    "version":  "v4.0.20",
+    "buildNumber":  342,
+    "versionBadge":  "v4.0.20 • Build 342",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-02T11:51:45+07:00",
-    "sha256":  "2762f1ff27fa42a3f1f5cca00dc9bff2927f62dcd008bff3b0f44871e24dc90c",
-    "sizeBytes":  2006528,
+    "releaseDate":  "2026-12-02T17:25:47+07:00",
+    "sha256":  "8058c42cc8c4acc45056988ff26320bcf8efb1bbcf4b554f1e023166a89d17bb",
+    "sizeBytes":  2013184,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.19 (Build 341): Goi toi uu do muot an toan S1..S6 cho mo hinh cam \u003c 10 tab/PC (giu nguyen 100% stealth/anti-detect \u0026 logic Auto): sua instTObs/bagFullObs bao DOM, giu ShaderCache/CodeCache chong khung dich shader, muot hoa rAF/watchdog nen 250ms \u0026 khu khung 0.8s, khu goi trung heartbeat \u0026 duyet 3D 15s khi farm yen on, noi CPU affinity 4-8 core/tab trong cung NUMA, gian nvidia-smi 300s, gom batch an/hien 1 lan save + lightweight JS."
+    "notes":  "v4.0.20 (Build 342): F1..F4 bit ro ri van tay phan cung \u0026 cold-start (WebRTC/DoH + passive stealth tab tat Auto, ColdStart gate 7s, WebGL/2D canvas + AudioBuffer + baseLatency + readPixels salt, iframe appendChild/insertBefore); V1..V4 sua ket ban do NPC noi map \u0026 recall WALK (fallback NPC noi map + backoff 10p, chan dong shop NPC noi map, giu TOWN_SHOP_*_HOLD + retry scan 4x, giu LastScanOccupiedCells khi chua ban xong); V5 xep man hinh 2 hang Top-Left co dinh 800x600 cho 1..6 tab \u0026 bao toan cua so user keo to \u003e900x720 (Test1..Test115 + Test95)."
 }
