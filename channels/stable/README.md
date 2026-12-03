@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.25 • Build 352`)
+# ZephiraClientAuto - `stable` (`v4.0.26 • Build 353`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.25-b352`
-- **Asset Setup 1-Click (2.01 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.25-b352](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.25-b352/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2107904 bytes
-- **SHA-256 Setup:** `5d15bd81128905b30ae8556c3d40322ca5b949210f64fff771f9872b18ead81d`
+- **Tag Release:** `v4.0.26-b353`
+- **Asset Setup 1-Click (2.02 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.26-b353](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.26-b353/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2117120 bytes
+- **SHA-256 Setup:** `45d10b607341181594548ea9f6e80baef6805c381dad9dc43986ed88ccdb869c`
 
 ## Noi dung cap nhat
-v4.0.25 (Build 352, stable): ZephiraClientAuto cho Zephira World 1.2.0.
+v4.0.26 (Build 353, stable): Sua triet de sot do Shop & FieldTrash/ItemDus (WC111 Leviathan Lv55, Spec BanSach, Da khoang, Buff Toan cau, Aging:05/Mix:0/20, DOM dinh the, sweep 4c/5b) + tang do nhay FieldTrash 50% ItemDus.
