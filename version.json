@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.23",
-    "buildNumber":  350,
-    "versionBadge":  "v4.0.23 • Build 350",
+    "version":  "v4.0.24",
+    "buildNumber":  351,
+    "versionBadge":  "v4.0.24 • Build 351",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-03T13:45:06+07:00",
-    "sha256":  "4ebbb0feb39c001a3e89b4b88d0e06581ce9a7a4e3e0bf27d806270b86627049",
-    "sizeBytes":  2094080,
+    "releaseDate":  "2026-12-03T15:59:20+07:00",
+    "sha256":  "c91724e5f361a07ca77f0cd0b1c3e2cdc04ab8d79fb6686a5dca7493ba97260c",
+    "sizeBytes":  2102272,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.23 (Build 350): Sua dut diem di chuyen/Party-TP/Anti-Die/Z-sign, nang cap Force Orb (Dai bay thong minh + mua EC104 fallback + skip Tap Hoa thua) va cung hoa pipeline/auction/watchdog (Test1..Test123 + Test95, 3x dev soak + stable soak PASS)."
+    "notes":  "v4.0.24 (Build 351, stable): ZephiraClientAuto cho Zephira World 1.2.0."
 }
