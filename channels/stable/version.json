@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.21",
-    "buildNumber":  343,
-    "versionBadge":  "v4.0.21 • Build 343",
+    "version":  "v4.0.22",
+    "buildNumber":  344,
+    "versionBadge":  "v4.0.22 • Build 344",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-02T22:54:42+07:00",
-    "sha256":  "c8158d4e70540a42cfab6231c2e196899e8880455ae16a1b02c8472983c0a003",
-    "sizeBytes":  2063360,
+    "releaseDate":  "2026-12-03T10:39:17+07:00",
+    "sha256":  "92fe55cff87791b100c7da3a3e5b489dc9311a8d72433bae5604080e5f5bea2e",
+    "sizeBytes":  2088448,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.21 (Build 343): (1) Ep Force Orb (Pillai) doc lap, dinh tuyen 4 tang \u0026 Fail-Closed giu Devine OS108+; (2) Bay toi Doi truong (.soc-panel) cho thanh vien PT, giu bai luu \u0026 chong bay nguoc ve thanh; (3) Sua dut diem vong lap Watchdog bao do/crash \u0026 reset tab khi login tay roi bat lai Auto (Test1..Test118 + Test95)."
+    "notes":  "v4.0.22 (Build 344): (1) Nhuong quyen Doi truong tam thoi truoc khi ve thanh (VeChai/ForceOrb/SheltomAuction) va chu dong tra lai khi ve bai (Test119); (2) Hoi tu dung diem luu chinh xac (\u003c=30u) \u0026 bat Auto-Hunt 1 nhip, cam spam Auto-Hunt (Test120); (3) Retry cung map khi lech diem luu uu tien bay den doi truong dung vi tri kem 5 lop chong bay lap vo han \u0026 bao ve gold \u003e=50k (cooldown 180s/60s, 1 lan/chuyen, 2 lan/15p) (Test1..Test121 + Test95)."
 }
