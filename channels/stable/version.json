@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.25",
-    "buildNumber":  352,
-    "versionBadge":  "v4.0.25 • Build 352",
+    "version":  "v4.0.26",
+    "buildNumber":  353,
+    "versionBadge":  "v4.0.26 • Build 353",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-03T18:18:16+07:00",
-    "sha256":  "5d15bd81128905b30ae8556c3d40322ca5b949210f64fff771f9872b18ead81d",
-    "sizeBytes":  2107904,
+    "releaseDate":  "2026-12-03T23:16:16+07:00",
+    "sha256":  "45d10b607341181594548ea9f6e80baef6805c381dad9dc43986ed88ccdb869c",
+    "sizeBytes":  2117120,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.25 (Build 352, stable): ZephiraClientAuto cho Zephira World 1.2.0."
+    "notes":  "v4.0.26 (Build 353, stable): Sua triet de sot do Shop \u0026 FieldTrash/ItemDus (WC111 Leviathan Lv55, Spec BanSach, Da khoang, Buff Toan cau, Aging:05/Mix:0/20, DOM dinh the, sweep 4c/5b) + tang do nhay FieldTrash 50% ItemDus."
 }
