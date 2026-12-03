@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.24 • Build 351`)
+# ZephiraClientAuto - `stable` (`v4.0.25 • Build 352`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.24-b351`
-- **Asset Setup 1-Click (2.00 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.24-b351](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.24-b351/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2102272 bytes
-- **SHA-256 Setup:** `c91724e5f361a07ca77f0cd0b1c3e2cdc04ab8d79fb6686a5dca7493ba97260c`
+- **Tag Release:** `v4.0.25-b352`
+- **Asset Setup 1-Click (2.01 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.25-b352](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.25-b352/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2107904 bytes
+- **SHA-256 Setup:** `5d15bd81128905b30ae8556c3d40322ca5b949210f64fff771f9872b18ead81d`
 
 ## Noi dung cap nhat
-v4.0.24 (Build 351, stable): ZephiraClientAuto cho Zephira World 1.2.0.
+v4.0.25 (Build 352, stable): ZephiraClientAuto cho Zephira World 1.2.0.
