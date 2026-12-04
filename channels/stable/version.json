@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.27",
-    "buildNumber":  354,
-    "versionBadge":  "v4.0.27 • Build 354",
+    "version":  "v4.0.28",
+    "buildNumber":  360,
+    "versionBadge":  "v4.0.28 • Build 360",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-04T08:21:42+07:00",
-    "sha256":  "c220c272684f30e7bb715213cb5743f89ee58ea94d9ecb8068d634bc16eb1987",
-    "sizeBytes":  2124288,
+    "releaseDate":  "2026-12-04T12:11:31+07:00",
+    "sha256":  "0f25426f64c0b65f54cbc38cd0869affc81ab2c8f3d0ac7803b87a8e48778719",
+    "sizeBytes":  2131968,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.27 (Build 354, stable): Sua bao quet hom do 909ms \u0026 chap chon mo tui V + sua triet de \u0027Tai khoan dang nhap o noi khac\u0027 (CDP WS frame tracking, .lr-chip.keep/CONNECTING WS guard, KICK_MODAL 25s/45s anti-deadlock \u0026 OOB tracking, WS close truoc Reload/Hot-Swap, dong bo 1 dong FieldTrash survival)."
+    "notes":  "v4.0.28 (Build 360, stable): Sua triet de DA108 Ring Armor \u0026 lem tooltip Phase 2 / huy tin dang sot do gui, tang toc ban Shop/FieldTrash an toan, hoi tu dung diem luu 1-2 buoc chan (\u003c=96u/128u), va tang 2x thoi gian cho xac dinh disconnect/treo may truoc khi reset tab (Test131-132)."
 }
