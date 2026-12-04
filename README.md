@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.30-b362`
-- **Tai truc tiep 1-Click Setup (2.03 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `eb5ec6b14947325b332dbaa15397369c0fb09af37294189873291be0143df4ed`
-- **Ghi chu:** v4.0.30 (Build 362, stable): Toi uu 4 cum di chuyen, ban do, Party TP & FieldTrash: chot den bai truc tiep <=30u/56u & bat Auto-Hunt 1 nhip chong RetryingUnstick/dot Core F9, cung hoa live CDP cho Party Leader Teleport, bo quet du Pass 4c khi SOLD_0 da xac minh, giu panel Phase 4 dong 1 lan, tang settle khi CONFIRM_TIMEOUT busy=True, dong bo 2 tui sau sort (ke ca skip-empty) va giam mo tui V thua (Test134).
+## Phien ban hien tai (`stable`): `v4.0.31-b363`
+- **Tai truc tiep 1-Click Setup (2.04 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
+- **SHA-256 (Setup):** `423ebb6a4295e5e758a765084cf14882e56e283922a8bc4f89a00f6f3eae64a9`
+- **Ghi chu:** v4.0.31 (Build 363, stable): Chong nhap nhay hom do 814x607 & chan bao mo tui V ngoai bai (clamp vh-2, bagUiInteractUntil, go zIndex=-45 doc-chi, ftPipeSinceFullMs Tui 2, ProactiveFieldSort +25s, debounce LOW_BELT, KeyE+gridSig); tang toc ban Shop/ItemDus & sua ket tab buy/auc-busy FieldTrash (giu 100% bao ve do quy & hover-nonce); cong nhan distOrig<=30u khi ve bai farm (Test135).
