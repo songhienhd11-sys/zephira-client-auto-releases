@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.26 • Build 353`)
+# ZephiraClientAuto - `stable` (`v4.0.27 • Build 354`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.26-b353`
-- **Asset Setup 1-Click (2.02 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.26-b353](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.26-b353/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2117120 bytes
-- **SHA-256 Setup:** `45d10b607341181594548ea9f6e80baef6805c381dad9dc43986ed88ccdb869c`
+- **Tag Release:** `v4.0.27-b354`
+- **Asset Setup 1-Click (2.03 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.27-b354](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.27-b354/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2124288 bytes
+- **SHA-256 Setup:** `c220c272684f30e7bb715213cb5743f89ee58ea94d9ecb8068d634bc16eb1987`
 
 ## Noi dung cap nhat
-v4.0.26 (Build 353, stable): Sua triet de sot do Shop & FieldTrash/ItemDus (WC111 Leviathan Lv55, Spec BanSach, Da khoang, Buff Toan cau, Aging:05/Mix:0/20, DOM dinh the, sweep 4c/5b) + tang do nhay FieldTrash 50% ItemDus.
+v4.0.27 (Build 354, stable): Sua bao quet hom do 909ms & chap chon mo tui V + sua triet de 'Tai khoan dang nhap o noi khac' (CDP WS frame tracking, .lr-chip.keep/CONNECTING WS guard, KICK_MODAL 25s/45s anti-deadlock & OOB tracking, WS close truoc Reload/Hot-Swap, dong bo 1 dong FieldTrash survival).
