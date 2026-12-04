@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.28 • Build 360`)
+# ZephiraClientAuto - `stable` (`v4.0.29 • Build 361`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.28-b360`
-- **Asset Setup 1-Click (2.03 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.28-b360](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.28-b360/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2131968 bytes
-- **SHA-256 Setup:** `0f25426f64c0b65f54cbc38cd0869affc81ab2c8f3d0ac7803b87a8e48778719`
+- **Tag Release:** `v4.0.29-b361`
+- **Asset Setup 1-Click (2.03 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.29-b361](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.29-b361/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2132480 bytes
+- **SHA-256 Setup:** `3419c5ec8234aa6ae9e9e38e65d6dd4fe6e29be0f0396a0210633bfe6ce5718e`
 
 ## Noi dung cap nhat
-v4.0.28 (Build 360, stable): Sua triet de DA108 Ring Armor & lem tooltip Phase 2 / huy tin dang sot do gui, tang toc ban Shop/FieldTrash an toan, hoi tu dung diem luu 1-2 buoc chan (<=96u/128u), va tang 2x thoi gian cho xac dinh disconnect/treo may truoc khi reset tab (Test131-132).
+v4.0.29 (Build 361, stable): Sua triet de loi lap mo hom do V (20.84s/2.7s/bypass FieldTrash thua) ke ca khi day mau belt & tui, mo rong selector dem stack mau tren belt, xoa cache doi tui 15s khi sel:NOT_FOUND va them trace VECHAI_FIELD_BAG_SCAN_OPEN (Test133).
