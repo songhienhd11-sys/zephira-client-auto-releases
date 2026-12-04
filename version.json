@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.28",
-    "buildNumber":  360,
-    "versionBadge":  "v4.0.28 • Build 360",
+    "version":  "v4.0.29",
+    "buildNumber":  361,
+    "versionBadge":  "v4.0.29 • Build 361",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-04T12:11:31+07:00",
-    "sha256":  "0f25426f64c0b65f54cbc38cd0869affc81ab2c8f3d0ac7803b87a8e48778719",
-    "sizeBytes":  2131968,
+    "releaseDate":  "2026-12-04T16:06:49+07:00",
+    "sha256":  "3419c5ec8234aa6ae9e9e38e65d6dd4fe6e29be0f0396a0210633bfe6ce5718e",
+    "sizeBytes":  2132480,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.28 (Build 360, stable): Sua triet de DA108 Ring Armor \u0026 lem tooltip Phase 2 / huy tin dang sot do gui, tang toc ban Shop/FieldTrash an toan, hoi tu dung diem luu 1-2 buoc chan (\u003c=96u/128u), va tang 2x thoi gian cho xac dinh disconnect/treo may truoc khi reset tab (Test131-132)."
+    "notes":  "v4.0.29 (Build 361, stable): Sua triet de loi lap mo hom do V (20.84s/2.7s/bypass FieldTrash thua) ke ca khi day mau belt \u0026 tui, mo rong selector dem stack mau tren belt, xoa cache doi tui 15s khi sel:NOT_FOUND va them trace VECHAI_FIELD_BAG_SCAN_OPEN (Test133)."
 }
