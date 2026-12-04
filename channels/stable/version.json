@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.29",
-    "buildNumber":  361,
-    "versionBadge":  "v4.0.29 • Build 361",
+    "version":  "v4.0.30",
+    "buildNumber":  362,
+    "versionBadge":  "v4.0.30 • Build 362",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-04T16:06:49+07:00",
-    "sha256":  "3419c5ec8234aa6ae9e9e38e65d6dd4fe6e29be0f0396a0210633bfe6ce5718e",
-    "sizeBytes":  2132480,
+    "releaseDate":  "2026-12-04T19:08:34+07:00",
+    "sha256":  "eb5ec6b14947325b332dbaa15397369c0fb09af37294189873291be0143df4ed",
+    "sizeBytes":  2133504,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.29 (Build 361, stable): Sua triet de loi lap mo hom do V (20.84s/2.7s/bypass FieldTrash thua) ke ca khi day mau belt \u0026 tui, mo rong selector dem stack mau tren belt, xoa cache doi tui 15s khi sel:NOT_FOUND va them trace VECHAI_FIELD_BAG_SCAN_OPEN (Test133)."
+    "notes":  "v4.0.30 (Build 362, stable): Toi uu 4 cum di chuyen, ban do, Party TP \u0026 FieldTrash: chot den bai truc tiep \u003c=30u/56u \u0026 bat Auto-Hunt 1 nhip chong RetryingUnstick/dot Core F9, cung hoa live CDP cho Party Leader Teleport, bo quet du Pass 4c khi SOLD_0 da xac minh, giu panel Phase 4 dong 1 lan, tang settle khi CONFIRM_TIMEOUT busy=True, dong bo 2 tui sau sort (ke ca skip-empty) va giam mo tui V thua (Test134)."
 }
