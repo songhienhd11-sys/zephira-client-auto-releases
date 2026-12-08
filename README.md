@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.33-b370`
-- **Tai truc tiep 1-Click Setup (2.07 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `d6c1754517b7290cb49d23afacc146e10951e378d50e044e2c5d6df0cf9af999`
-- **Ghi chu:** v4.0.33 (Build 370, stable): Triet tan goc loi nhay hom do khi an V & xung dot WM z-index (-40..-1 vs bot -45), giu nguyen --hud-z, pre-clamp 0 ghi DOM trong viewport (vw+2/vh-2), bo pointerup + timer one-shot go 9999, phan biet hom do user mo vs bot mo, cooldown 25s chong FT_BYPASS (Test139); va khong bo sot Orbital Amulet OM111 khi dua do len ItemDus/FieldTrash (Test138).
+## Phien ban hien tai (`stable`): `v4.0.34-b371`
+- **Tai truc tiep 1-Click Setup (2.10 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
+- **SHA-256 (Setup):** `e707930725ca396990ea61c8a60c9dd19d8e7bdd8e9b34cd57094dbd16544fe6`
+- **Ghi chu:** v4.0.34 (Build 371, stable): (1) Ep Force Orb (Pillai) 100% click chuot trai tung vien Sheltom hop le (0 nut Dien runtime, 0 chuot phai nhac do, cho bang Force + tui on dinh 2 mau, z-index 9999 + keo tam khung, sua ket Dai bay Navisko & don modal che NPC/[+]) (Test140); (2) Don sach bang Ho so nguoi choi (.pfl-panel), .hud-targetmenu & 5 bang anh em Drawer theo ky luat X-only (0 click Thi tham, bao toan .prf-ch/.prf-launch & to doi) qua 7 tang WildFarm HTTPS, Fine-Approach, Town/Blue Core, Shop, ItemDus, Watchdog & ClearSanitize, giu hom do user mo khi dung Core belt (Test141).
