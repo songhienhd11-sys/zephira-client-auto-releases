@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.37",
-    "buildNumber":  374,
-    "versionBadge":  "v4.0.37 • Build 374",
+    "version":  "v4.0.38",
+    "buildNumber":  380,
+    "versionBadge":  "v4.0.38 • Build 380",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-11T00:24:00+07:00",
-    "sha256":  "c03ed098c6cb47ed124504055885d0664a24ec11d0c896bc37214c8906c9f8dc",
-    "sizeBytes":  2266112,
+    "releaseDate":  "2026-12-11T05:05:12+07:00",
+    "sha256":  "f5bf9bec3f07310cf63078f28e0ab0a26542538541a6cea198210868bc977489",
+    "sizeBytes":  2270720,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.37 (Build 374, stable): ZephiraClientAuto cho Zephira World 1.2.0."
+    "notes":  "v4.0.38 (Build 380, stable): Khoi phuc toc do ban do shop tap hoa ngang Build 371 giu nguyen 100% lop bao ve DEVO 31-33 (Test147)."
 }
