@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.38",
-    "buildNumber":  380,
-    "versionBadge":  "v4.0.38 • Build 380",
+    "version":  "v4.0.39",
+    "buildNumber":  381,
+    "versionBadge":  "v4.0.39 • Build 381",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-11T05:05:12+07:00",
-    "sha256":  "f5bf9bec3f07310cf63078f28e0ab0a26542538541a6cea198210868bc977489",
-    "sizeBytes":  2270720,
+    "releaseDate":  "2026-12-11T17:16:07+07:00",
+    "sha256":  "3ce5ab350bc0aeb05df4152dd91304b62c58e20f18c14a53d6ea0268f1524b2e",
+    "sizeBytes":  2271232,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.38 (Build 380, stable): Khoi phuc toc do ban do shop tap hoa ngang Build 371 giu nguyen 100% lop bao ve DEVO 31-33 (Test147)."
+    "notes":  "v4.0.39 (Build 381, stable): Sua triet de loi cai dat phim tat lap lien tuc STX_KEYS_TABLE_EMPTY (unwrap CDP envelope, sua selector .stx-tab/isVis, bao ve focus input .stx, tat han vong lap khi AutoSyncHotkeysToNewTabs=false hoac xoa rong phim) (Test148)."
 }
