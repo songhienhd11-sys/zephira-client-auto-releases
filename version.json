@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.41",
-    "buildNumber":  383,
-    "versionBadge":  "v4.0.41 • Build 383",
+    "version":  "v4.0.42",
+    "buildNumber":  384,
+    "versionBadge":  "v4.0.42 • Build 384",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-14T03:47:21+07:00",
-    "sha256":  "5b348eb38654b8fbe440a9d3fd58aad546154257194e24b11dd673dcdbbbc759",
-    "sizeBytes":  2330112,
+    "releaseDate":  "2026-12-14T16:24:23+07:00",
+    "sha256":  "69dc887f4ad17f956f6b4c894b853ae2fd42e484eae0bbf77c32f8e34c8b2186",
+    "sizeBytes":  2337280,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.41 (Build 383): Mua Sheltom tren Cho Dau Gia doc lap uu tien #1 \u0026 tang toc mua da don vi: (1) Co lap tuyet doi luong mua Sheltom khoi moi luong khac (Clear/Sanitize 5 profile, Watchdog, runtime_payload.js sweeps, Auto-Hunt, VeChai, GoldGather, ForceOrb, SheltomAuction, FieldTrash, Party, DeathCircuit, STALE_TELEMETRY, Hide/Show/Settings) bang lease JS sheltomMarketBuyLeaseUntil + chan C# IsTabPendingOrActive, giu 60 FPS \u0026 eco=false ke ca tab standalone bo tick Auto, va hoan UNCHECKED_HANDS_OFF an toan khi bo tick giua chung; (2) Sua triet de loi mua 2/10 roi dung (bo spam .auc-clear tung vien, bo ProxyIpActionGate, tai su dung trang thai carriedState, chong nhan nham OUT_OF_STOCK khi DOM rong thoang qua ~1.1s, leo thang 2 tang Retry #1 refresh -\u003e Retry #2 full filter reset, tu mo lai .auc-panel + doi soat vang khi panel bi an giua chung va fail-closed chong mua du) (Test149, Test153)."
+    "notes":  "v4.0.42 (Build 384): Sua toan dien luong gui do len (FieldTrash + SheltomAuction + ItemDus), khoi phuc nhip quet Tui 2 \u003c=90s nhu Build 371, toi uu ban shop \u0026 han che mo V co tra Tui 1 + bao toan tui user, va cach ly tuyet doi voi SheltomMarketBuy uu tien #1 (Test152-154)."
 }
