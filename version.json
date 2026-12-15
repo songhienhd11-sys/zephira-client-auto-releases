@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.47",
-    "buildNumber":  394,
-    "versionBadge":  "v4.0.47 • Build 394",
+    "version":  "v4.0.48",
+    "buildNumber":  400,
+    "versionBadge":  "v4.0.48 • Build 400",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-15T22:00:41+07:00",
-    "sha256":  "195f49eae3899b184732266bee36724ea14075a090331a7107993c563a149a8c",
-    "sizeBytes":  2397184,
+    "releaseDate":  "2026-12-15T23:25:47+07:00",
+    "sha256":  "4f5546802205c088ca5ea6d76e07b7810509ca37f4e3671d9ca37aef00bb0e5c",
+    "sizeBytes":  2400256,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.47 (Build 394): DEVO-36 Gia co toan dien luong Gui Do Len (FieldTrashAuctionEngine) va Rut Xuong Ban (ItemDus -\u003e Bag -\u003e Shop) — Nghiem thu /swarm 3 vong doc lap Gemini 4 Carbon High + Gemini 4 Hydrogen XHigh 0C/0H/0M/0L, 0/46 ham khoa cung bi dung, 0 vi pham AF-01..AF-12, full Test1..Test161 + Test95 + 30s hidden soak PASS."
+    "notes":  "v4.0.48 (Build 400): DEVO-37 Khoi phuc tap NPC Tap Hoa chuan nhu Ban 371 (100% CDP isTrusted, 0 vi pham AF-01..AF-12) va Ve sat diem luu goc 0u sau khi ban do (Test1..Test162 + Test95 + 30s hidden soak PASS, /swarm dual audit Gemini 4 Carbon High + Gemini 4 Hydrogen XHigh 0C/0H/0M/0L)."
 }
