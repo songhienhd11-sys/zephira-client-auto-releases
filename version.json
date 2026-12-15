@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.45",
-    "buildNumber":  392,
-    "versionBadge":  "v4.0.45 • Build 392",
+    "version":  "v4.0.46",
+    "buildNumber":  393,
+    "versionBadge":  "v4.0.46 • Build 393",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-15T17:07:29+07:00",
-    "sha256":  "6153738afc615469f40efc7582faec58a34df00aaec3ce956ad07fc17a1f7135",
-    "sizeBytes":  2385920,
+    "releaseDate":  "2026-12-15T20:10:20+07:00",
+    "sha256":  "5cdd133fa77a6e83c4c536d7e864075ffddbb8763e68c7e5098f2ade607c02c5",
+    "sizeBytes":  2389504,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.45 (Build 392, stable): ZephiraClientAuto cho Zephira World 1.2.0."
+    "notes":  "v4.0.46 (Build 393): DEVO-35 Sua triet de loi lap check vi tri khi da den NPC Tap Hoa \u0026 tap chuan than NPC (Nghiem thu /swarm 2 vong Gemini 4 Carbon High + Gemini 4 Hydrogen XHigh 0C/0H/0M/0L, giu 100% khoa chong van tay AF-01..AF-12): (1) Go bay ban kinh 48u trong NavigateToMapPointViaCdpAsync qua EvaluateLooseTownArrivalSatisfied (\u003c=165u hoac dung yen \u003e=1.5s trong \u003c=180u, giu nguyen requireCloseTownPoint=true cho Warpgate/TownTrade); (2) Mo rong luoi tap than NPC ne bien ten nguoi choi [data-kind=player] (cx+-14/+-22, bottom+16..32, tra cxAlt) bao toan 100% khien Profile; (3) Uu tien hover dung pin NPC Tap Hoa theo (u,v) cua thanh tren GuideMap HTTPS \u0026 dong GuideMap bang CDP isTrusted; (4) Cat vong poll vi tri 11-26s khong tai trong WalkToTownGroceryAndOpenVerifiedShopV2CdpAsync voi retry tap 3 nhip, 900ms postTapTick hydration \u0026 shopOpeningNow (Test160)."
 }
