@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.51",
-    "buildNumber":  403,
-    "versionBadge":  "v4.0.51 • Build 403",
+    "version":  "v4.0.52",
+    "buildNumber":  404,
+    "versionBadge":  "v4.0.52 • Build 404",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-16T11:56:30+07:00",
-    "sha256":  "28892078f69772004e4a3f200396211f7035cd74109797a025f9f98240321cc5",
-    "sizeBytes":  2408960,
+    "releaseDate":  "2026-12-16T13:56:03+07:00",
+    "sha256":  "e5bac40d12767dd2d072ecf79a852b448a52d7ca7dd2b1e475fc05834bd97b6e",
+    "sizeBytes":  2412544,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.51 (Build 403): Wave B-1 (DEVO-40) — Triet tieu 3 loi CRITICAL deadlock hang doi WeightedFairAttentionQueue/CTS, khoa kin moi nhanh Heavy lease \u0026 PendingWildStuckTownRecall, va xoa cache tooltip 10 phut tren moi diem thay doi tui do (Dual /swarm review 2 vong PASS 0C/0H/0M/0L, Test165)."
+    "notes":  "v4.0.52 (Build 404): Wave B-2 (DEVO-41) — FieldTrash drift guard, ItemDus Qty/Close HTTPS, ForceOrb/VeChai isolation, AutoHunt fail-closed \u0026 BlueCore/PreDump lease guards (Dual /swarm review Gemini 4 Hydrogen XHigh + Gemini 4 Carbon High PASS 0C/0H/0M/0L; 0/46 frozen symbols; 0 AF-01..AF-12; Test1..Test166+Test95 \u0026 3x30s SW_HIDE soak PASS)."
 }
