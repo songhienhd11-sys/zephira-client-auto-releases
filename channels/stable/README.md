@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.55 • Build 412`)
+# ZephiraClientAuto - `stable` (`v4.0.56 • Build 413`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.55-b412`
-- **Asset Setup 1-Click (2.32 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.55-b412](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.55-b412/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2431488 bytes
-- **SHA-256 Setup:** `1ff39763945cfbb0896463c2b9a8ef5bfbe58a5f45e01806474605a68668f71e`
+- **Tag Release:** `v4.0.56-b413`
+- **Asset Setup 1-Click (2.32 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.56-b413](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.56-b413/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2433536 bytes
+- **SHA-256 Setup:** `e87aa66ab841b8455ecf8f937b6d3dc4c64ba9a59cdcb3df671dd9db1b2d7790`
 
 ## Noi dung cap nhat
-v4.0.55 (Build 412) - Wave D-1 (DEVO-44): C7 standalone SheltomAuction survival across Gate #0/auto-off & FleetBrain kind-filtered queue cleanup; C9 ParseGoldAmountText Unicode spaces/1e12 cap/no overflow fallthrough & ParseAuctionStats30d grouped sales + word-boundary m/k; C10 SheltomMarketBuy lease-safe clear; C11 buy-lease isolation in close/sanitation/PreDump/standalone trigger & async 3.5s drain wait; C12 PreDumpInFlight/linked CTS/WorkerGeneration mutual exclusion; C13 reset market search currency/own/price filters; D14/D15 Watchdog AUTO_HUNT canary & Guard 6a deferred strikes; D18 ForceOrb spiral noPath/click/menu verification; D19 ReloginLoopPaused enforcement across KICK_MODAL/LOGIN_FORM/SERVER_SELECT/CHAR_SELECT + reset on Auto-On/recovery. Dual /swarm review PASS 0C/0H/0M/0L, Test1..Test169 PASS, 3x30s SW_HIDE soak PASS, 0/46 frozen symbols touched, 0 AF-01..AF-12.
+v4.0.56 (Build 413) - DEVO-45: Ricarten (Namy), Pillai (Philia) & Navisko (Byant/Umph) Grocery NPC tap hardening. (1) 3D Hover-Radar: WebGL vertical-FOV scaling clamp(vh/600, 0.75..2.5), dense 8-point inner ring, candidate cap 22->38 (fixing {214,0} truncation), hover settle delay 50ms->85ms (incl. fast reopen); (2) GuideMap HTTPS: unlabeled pin cap 40->64 & hoverLimit 24->48 (covering all 44 Ricarten pins), mute bare .gm-guide-me/.gm-me with container guard & Vault WeakMap restore, 7-arg prevTipText overload filtering self-marker tooltips (Ban/You/Voce incl. NFD) & stale tips read-only (0 DOM mutation), pre-hovered pin :hover (preHoverCx/Cy) & lastCursorPinX/Y acceptance for retry rounds & 1-pin maps, cross-town guideImgStage UV fallback, Navisko Umph pass===1/2 parity; (3) Navisko Z=0: ComputeCanonicalWorldDistance2D across V1/V2/cached-reopen + V1 hover-lock 210u parity. Dual /swarm 2-round review PASS 0C/0H/0M/0L (reviewer-carbon Gemini 4 Carbon High + reviewer-opus R1 Claude Opus 5.5 High / R2 Gemini 4 Hydrogen XHigh), Test1..Test170 + Test95 PASS, 3x30s SW_HIDE soak PASS, 0/46 frozen symbols, 0 AF-01..AF-12.
