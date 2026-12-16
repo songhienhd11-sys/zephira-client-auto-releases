@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.52-b404`
+## Phien ban hien tai (`stable`): `v4.0.53-b410`
 - **Tai truc tiep 1-Click Setup (2.30 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `e5bac40d12767dd2d072ecf79a852b448a52d7ca7dd2b1e475fc05834bd97b6e`
-- **Ghi chu:** v4.0.52 (Build 404): Wave B-2 (DEVO-41) — FieldTrash drift guard, ItemDus Qty/Close HTTPS, ForceOrb/VeChai isolation, AutoHunt fail-closed & BlueCore/PreDump lease guards (Dual /swarm review Gemini 4 Hydrogen XHigh + Gemini 4 Carbon High PASS 0C/0H/0M/0L; 0/46 frozen symbols; 0 AF-01..AF-12; Test1..Test166+Test95 & 3x30s SW_HIDE soak PASS).
+- **SHA-256 (Setup):** `e0788d821450bd2484260d2c82f824ff2fb42ec13d27a90d4efb37224ddd27c5`
+- **Ghi chu:** v4.0.53 (Build 410): Wave C-1 (DEVO-42) - WS telemetry shield upgrade (C4), ProxyHotSwapBarrier protection & clean-boundary/close/restart/dead-proxy lifecycle (C5), unchecked open-tab Direct<->Proxy IP leak guard in SaveTabAccountAndProxyAsync & ApplyQuickBulkProxiesToTabs (C6), CDP CdpLivenessTracker _sync/_epoch & cross-socket _pendingEvaluationSockets + atomic _ws + Drag/Canary attention timeout + 0ms EcoMode FPS wake & effFg for FieldTrash/SheltomAuction/ForceOrb (E23). Dual /swarm review 2 rounds (Gemini 4 Hydrogen XHigh + Gemini 4 Carbon High) PASS 0C/0H/0M/0L, 0/46 frozen symbols touched, 0 AF-01..AF-12 violations, Test167 added.
