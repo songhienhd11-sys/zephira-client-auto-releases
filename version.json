@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.55",
-    "buildNumber":  412,
-    "versionBadge":  "v4.0.55 • Build 412",
+    "version":  "v4.0.56",
+    "buildNumber":  413,
+    "versionBadge":  "v4.0.56 • Build 413",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-16T20:51:31+07:00",
-    "sha256":  "1ff39763945cfbb0896463c2b9a8ef5bfbe58a5f45e01806474605a68668f71e",
-    "sizeBytes":  2431488,
+    "releaseDate":  "2026-12-17T00:51:13+07:00",
+    "sha256":  "e87aa66ab841b8455ecf8f937b6d3dc4c64ba9a59cdcb3df671dd9db1b2d7790",
+    "sizeBytes":  2433536,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.55 (Build 412) - Wave D-1 (DEVO-44): C7 standalone SheltomAuction survival across Gate #0/auto-off \u0026 FleetBrain kind-filtered queue cleanup; C9 ParseGoldAmountText Unicode spaces/1e12 cap/no overflow fallthrough \u0026 ParseAuctionStats30d grouped sales + word-boundary m/k; C10 SheltomMarketBuy lease-safe clear; C11 buy-lease isolation in close/sanitation/PreDump/standalone trigger \u0026 async 3.5s drain wait; C12 PreDumpInFlight/linked CTS/WorkerGeneration mutual exclusion; C13 reset market search currency/own/price filters; D14/D15 Watchdog AUTO_HUNT canary \u0026 Guard 6a deferred strikes; D18 ForceOrb spiral noPath/click/menu verification; D19 ReloginLoopPaused enforcement across KICK_MODAL/LOGIN_FORM/SERVER_SELECT/CHAR_SELECT + reset on Auto-On/recovery. Dual /swarm review PASS 0C/0H/0M/0L, Test1..Test169 PASS, 3x30s SW_HIDE soak PASS, 0/46 frozen symbols touched, 0 AF-01..AF-12."
+    "notes":  "v4.0.56 (Build 413) - DEVO-45: Ricarten (Namy), Pillai (Philia) \u0026 Navisko (Byant/Umph) Grocery NPC tap hardening. (1) 3D Hover-Radar: WebGL vertical-FOV scaling clamp(vh/600, 0.75..2.5), dense 8-point inner ring, candidate cap 22-\u003e38 (fixing {214,0} truncation), hover settle delay 50ms-\u003e85ms (incl. fast reopen); (2) GuideMap HTTPS: unlabeled pin cap 40-\u003e64 \u0026 hoverLimit 24-\u003e48 (covering all 44 Ricarten pins), mute bare .gm-guide-me/.gm-me with container guard \u0026 Vault WeakMap restore, 7-arg prevTipText overload filtering self-marker tooltips (Ban/You/Voce incl. NFD) \u0026 stale tips read-only (0 DOM mutation), pre-hovered pin :hover (preHoverCx/Cy) \u0026 lastCursorPinX/Y acceptance for retry rounds \u0026 1-pin maps, cross-town guideImgStage UV fallback, Navisko Umph pass===1/2 parity; (3) Navisko Z=0: ComputeCanonicalWorldDistance2D across V1/V2/cached-reopen + V1 hover-lock 210u parity. Dual /swarm 2-round review PASS 0C/0H/0M/0L (reviewer-carbon Gemini 4 Carbon High + reviewer-opus R1 Claude Opus 5.5 High / R2 Gemini 4 Hydrogen XHigh), Test1..Test170 + Test95 PASS, 3x30s SW_HIDE soak PASS, 0/46 frozen symbols, 0 AF-01..AF-12."
 }
