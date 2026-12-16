@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.50-b402`
+## Phien ban hien tai (`stable`): `v4.0.51-b403`
 - **Tai truc tiep 1-Click Setup (2.30 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `6ebeefca979c6a0a877d72c0b360b2a5879dbec61ae36e1354ccb9075724dcb7`
-- **Ghi chu:** v4.0.50 (Build 402): Wave A (DEVO-39) — Tap NPC Tap Hoa ca 3 thanh bang Hover-Radar ten gan dung (cursors/talk.png + ten chan dung, 0 tap mu) + GuideMap chong de pin + Ban dem CHI sang Pillai (chan han Dai bay Ricarten & bo 50/50) + Fix Z=0 mmStg + Chan mua mu 12 Core + ValuableModal HTTPS trusted click (Test164).
+- **SHA-256 (Setup):** `28892078f69772004e4a3f200396211f7035cd74109797a025f9f98240321cc5`
+- **Ghi chu:** v4.0.51 (Build 403): Wave B-1 (DEVO-40) — Triet tieu 3 loi CRITICAL deadlock hang doi WeightedFairAttentionQueue/CTS, khoa kin moi nhanh Heavy lease & PendingWildStuckTownRecall, va xoa cache tooltip 10 phut tren moi diem thay doi tui do (Dual /swarm review 2 vong PASS 0C/0H/0M/0L, Test165).
