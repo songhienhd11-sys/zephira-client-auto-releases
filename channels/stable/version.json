@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.56",
-    "buildNumber":  413,
-    "versionBadge":  "v4.0.56 • Build 413",
+    "version":  "v4.0.57",
+    "buildNumber":  414,
+    "versionBadge":  "v4.0.57 • Build 414",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-17T00:51:13+07:00",
-    "sha256":  "e87aa66ab841b8455ecf8f937b6d3dc4c64ba9a59cdcb3df671dd9db1b2d7790",
-    "sizeBytes":  2433536,
+    "releaseDate":  "2026-12-17T15:54:34+07:00",
+    "sha256":  "e12d82b263d10b6a8a7ff5980ef956fc1e323a2bebef190d77c67cf9dcf36a42",
+    "sizeBytes":  2442240,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.56 (Build 413) - DEVO-45: Ricarten (Namy), Pillai (Philia) \u0026 Navisko (Byant/Umph) Grocery NPC tap hardening. (1) 3D Hover-Radar: WebGL vertical-FOV scaling clamp(vh/600, 0.75..2.5), dense 8-point inner ring, candidate cap 22-\u003e38 (fixing {214,0} truncation), hover settle delay 50ms-\u003e85ms (incl. fast reopen); (2) GuideMap HTTPS: unlabeled pin cap 40-\u003e64 \u0026 hoverLimit 24-\u003e48 (covering all 44 Ricarten pins), mute bare .gm-guide-me/.gm-me with container guard \u0026 Vault WeakMap restore, 7-arg prevTipText overload filtering self-marker tooltips (Ban/You/Voce incl. NFD) \u0026 stale tips read-only (0 DOM mutation), pre-hovered pin :hover (preHoverCx/Cy) \u0026 lastCursorPinX/Y acceptance for retry rounds \u0026 1-pin maps, cross-town guideImgStage UV fallback, Navisko Umph pass===1/2 parity; (3) Navisko Z=0: ComputeCanonicalWorldDistance2D across V1/V2/cached-reopen + V1 hover-lock 210u parity. Dual /swarm 2-round review PASS 0C/0H/0M/0L (reviewer-carbon Gemini 4 Carbon High + reviewer-opus R1 Claude Opus 5.5 High / R2 Gemini 4 Hydrogen XHigh), Test1..Test170 + Test95 PASS, 3x30s SW_HIDE soak PASS, 0/46 frozen symbols, 0 AF-01..AF-12."
+    "notes":  "v4.0.57 (Build 414) - DEVO-46: Fix Sheltom Market Buy mandatory second confirmation popup (.uk-ask .uk-ask-box.cost, fail-closed Gold-only/item/cap check, collapsed .auc-acc toggle, formatted \u00275.000\u0027 filter parity, \u0027da duoc ban\u0027 race marker, stray modal dismiss on Back) \u0026 speed up per-item grocery shop sell (always-on sfHotEls modal guard + gated 50+ overlay scan on clean streak, inline hidden rAF tick in atomicProbeJs, tightened hidden tipPollWaits 6/18ms with \u003e=750ms window, natural right-click hold [26..54ms], fast postSellProbeJs omitting 9-pt elementFromPoint before 125ms + adaptive HTTPS poll-0 RTT floor [28..55ms], syncHudUix remount guard, preserving 100% Mix/Aging/Perfect/Spec/Boss/BI108 guards). Test171."
 }
