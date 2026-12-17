@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.56 • Build 413`)
+# ZephiraClientAuto - `stable` (`v4.0.57 • Build 414`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.56-b413`
-- **Asset Setup 1-Click (2.32 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.56-b413](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.56-b413/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2433536 bytes
-- **SHA-256 Setup:** `e87aa66ab841b8455ecf8f937b6d3dc4c64ba9a59cdcb3df671dd9db1b2d7790`
+- **Tag Release:** `v4.0.57-b414`
+- **Asset Setup 1-Click (2.33 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.57-b414](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.57-b414/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2442240 bytes
+- **SHA-256 Setup:** `e12d82b263d10b6a8a7ff5980ef956fc1e323a2bebef190d77c67cf9dcf36a42`
 
 ## Noi dung cap nhat
-v4.0.56 (Build 413) - DEVO-45: Ricarten (Namy), Pillai (Philia) & Navisko (Byant/Umph) Grocery NPC tap hardening. (1) 3D Hover-Radar: WebGL vertical-FOV scaling clamp(vh/600, 0.75..2.5), dense 8-point inner ring, candidate cap 22->38 (fixing {214,0} truncation), hover settle delay 50ms->85ms (incl. fast reopen); (2) GuideMap HTTPS: unlabeled pin cap 40->64 & hoverLimit 24->48 (covering all 44 Ricarten pins), mute bare .gm-guide-me/.gm-me with container guard & Vault WeakMap restore, 7-arg prevTipText overload filtering self-marker tooltips (Ban/You/Voce incl. NFD) & stale tips read-only (0 DOM mutation), pre-hovered pin :hover (preHoverCx/Cy) & lastCursorPinX/Y acceptance for retry rounds & 1-pin maps, cross-town guideImgStage UV fallback, Navisko Umph pass===1/2 parity; (3) Navisko Z=0: ComputeCanonicalWorldDistance2D across V1/V2/cached-reopen + V1 hover-lock 210u parity. Dual /swarm 2-round review PASS 0C/0H/0M/0L (reviewer-carbon Gemini 4 Carbon High + reviewer-opus R1 Claude Opus 5.5 High / R2 Gemini 4 Hydrogen XHigh), Test1..Test170 + Test95 PASS, 3x30s SW_HIDE soak PASS, 0/46 frozen symbols, 0 AF-01..AF-12.
+v4.0.57 (Build 414) - DEVO-46: Fix Sheltom Market Buy mandatory second confirmation popup (.uk-ask .uk-ask-box.cost, fail-closed Gold-only/item/cap check, collapsed .auc-acc toggle, formatted '5.000' filter parity, 'da duoc ban' race marker, stray modal dismiss on Back) & speed up per-item grocery shop sell (always-on sfHotEls modal guard + gated 50+ overlay scan on clean streak, inline hidden rAF tick in atomicProbeJs, tightened hidden tipPollWaits 6/18ms with >=750ms window, natural right-click hold [26..54ms], fast postSellProbeJs omitting 9-pt elementFromPoint before 125ms + adaptive HTTPS poll-0 RTT floor [28..55ms], syncHudUix remount guard, preserving 100% Mix/Aging/Perfect/Spec/Boss/BI108 guards). Test171.
