@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.57",
-    "buildNumber":  414,
-    "versionBadge":  "v4.0.57 • Build 414",
+    "version":  "v4.0.58",
+    "buildNumber":  420,
+    "versionBadge":  "v4.0.58 • Build 420",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-17T15:54:34+07:00",
-    "sha256":  "e12d82b263d10b6a8a7ff5980ef956fc1e323a2bebef190d77c67cf9dcf36a42",
-    "sizeBytes":  2442240,
+    "releaseDate":  "2026-12-19T11:44:43+07:00",
+    "sha256":  "79efd439b8b63829f0b6f2108443c9af22784102e8c77de94bd5bfd736e9a5f0",
+    "sizeBytes":  2446848,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.57 (Build 414) - DEVO-46: Fix Sheltom Market Buy mandatory second confirmation popup (.uk-ask .uk-ask-box.cost, fail-closed Gold-only/item/cap check, collapsed .auc-acc toggle, formatted \u00275.000\u0027 filter parity, \u0027da duoc ban\u0027 race marker, stray modal dismiss on Back) \u0026 speed up per-item grocery shop sell (always-on sfHotEls modal guard + gated 50+ overlay scan on clean streak, inline hidden rAF tick in atomicProbeJs, tightened hidden tipPollWaits 6/18ms with \u003e=750ms window, natural right-click hold [26..54ms], fast postSellProbeJs omitting 9-pt elementFromPoint before 125ms + adaptive HTTPS poll-0 RTT floor [28..55ms], syncHudUix remount guard, preserving 100% Mix/Aging/Perfect/Spec/Boss/BI108 guards). Test171."
+    "notes":  "v4.0.58 (Build 420) - DEVO-47: Fix Sheltom Market Buy filter accordion collapse detection (.auc-acc-body vs .auc-acc-bar), EnsureFilterAccordionOpenAsync, WaitPanelNotBusyBriefAsync, \u003cselect\u003e blur/busy resilience, .auc-pr-in focus-verified typing \u0026 dot/comma formatting, ordered filter sequence (open filter -\u003e sheltom -\u003e priceAsc -\u003e gold -\u003e hide -\u003e name+Enter -\u003e maxCap+Tab), and SelectLowestEligibleCardOnPage full-page lowest-price scan skipping disabled/.auc-wait/own. Test172."
 }
