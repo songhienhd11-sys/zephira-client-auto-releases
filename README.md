@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.60-b422`
+## Phien ban hien tai (`stable`): `v4.0.61-b423`
 - **Tai truc tiep 1-Click Setup (2.36 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `7c1f310167f0e49846dcc2a420a91186da7078644ef22cc6bab9514db526f2c1`
-- **Ghi chu:** v4.0.60 (Build 422) - DEVO-49: Khoi phuc bay theo chu PT sau khi ban do (go chan nham FieldTrashAuctionEngine.IsTabPendingOrActive) va tu dong moi lai vao PT boi tab dang giu key thuc te khi acc o thanh ban do lau bi mat PT (100% CDP isTrusted, 0/46 ham khoa cung, 0 AF-01..AF-12, Test174).
+- **SHA-256 (Setup):** `0b460226ab7db992953600c49d95cc031baa71d111a14216f32fe3924bf5d6c8`
+- **Ghi chu:** v4.0.61 (Build 423) - DEVO-50: Cat bo cac buoc check V / scan / doi tui thua trong luong ban do Thanh <-> rut ItemDus & BI108 (bo Sort+scan V thua Round 0 khi tui thoang, ItemDus doc passive InvenWindowOpen & rut thang Tui 2 -> 1x KeyE -> Tui 1, giu khoa o 4-phan non-consumable qua cac vong rut ItemDus + prune sau Sort, bo trung lap dong/clean V khi mo lai Tap Hoa, BI108 tai su dung finalScan & VerifiedBlueCoreCount; 0/46 ham khoa cung, 0 AF-01..AF-12, 2 vong review doc lap PASS, Test175).
