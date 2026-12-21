@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.60",
-    "buildNumber":  422,
-    "versionBadge":  "v4.0.60 • Build 422",
+    "version":  "v4.0.61",
+    "buildNumber":  423,
+    "versionBadge":  "v4.0.61 • Build 423",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-21T01:57:52+07:00",
-    "sha256":  "7c1f310167f0e49846dcc2a420a91186da7078644ef22cc6bab9514db526f2c1",
-    "sizeBytes":  2469888,
+    "releaseDate":  "2026-12-22T01:32:51+07:00",
+    "sha256":  "0b460226ab7db992953600c49d95cc031baa71d111a14216f32fe3924bf5d6c8",
+    "sizeBytes":  2471936,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.60 (Build 422) - DEVO-49: Khoi phuc bay theo chu PT sau khi ban do (go chan nham FieldTrashAuctionEngine.IsTabPendingOrActive) va tu dong moi lai vao PT boi tab dang giu key thuc te khi acc o thanh ban do lau bi mat PT (100% CDP isTrusted, 0/46 ham khoa cung, 0 AF-01..AF-12, Test174)."
+    "notes":  "v4.0.61 (Build 423) - DEVO-50: Cat bo cac buoc check V / scan / doi tui thua trong luong ban do Thanh \u003c-\u003e rut ItemDus \u0026 BI108 (bo Sort+scan V thua Round 0 khi tui thoang, ItemDus doc passive InvenWindowOpen \u0026 rut thang Tui 2 -\u003e 1x KeyE -\u003e Tui 1, giu khoa o 4-phan non-consumable qua cac vong rut ItemDus + prune sau Sort, bo trung lap dong/clean V khi mo lai Tap Hoa, BI108 tai su dung finalScan \u0026 VerifiedBlueCoreCount; 0/46 ham khoa cung, 0 AF-01..AF-12, 2 vong review doc lap PASS, Test175)."
 }
