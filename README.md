@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.61-b423`
+## Phien ban hien tai (`stable`): `v4.0.62-b424`
 - **Tai truc tiep 1-Click Setup (2.36 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `0b460226ab7db992953600c49d95cc031baa71d111a14216f32fe3924bf5d6c8`
-- **Ghi chu:** v4.0.61 (Build 423) - DEVO-50: Cat bo cac buoc check V / scan / doi tui thua trong luong ban do Thanh <-> rut ItemDus & BI108 (bo Sort+scan V thua Round 0 khi tui thoang, ItemDus doc passive InvenWindowOpen & rut thang Tui 2 -> 1x KeyE -> Tui 1, giu khoa o 4-phan non-consumable qua cac vong rut ItemDus + prune sau Sort, bo trung lap dong/clean V khi mo lai Tap Hoa, BI108 tai su dung finalScan & VerifiedBlueCoreCount; 0/46 ham khoa cung, 0 AF-01..AF-12, 2 vong review doc lap PASS, Test175).
+- **SHA-256 (Setup):** `eb70398b480fcdd2a1beb88e59de1461b902fc07739f4f850889808a85bab8da`
+- **Ghi chu:** v4.0.62 (Build 424) - DEVO-51: Triet tieu 100% check V va quet hom do thua giua cac luot ban SellOnly va rut ItemDus, chi kiem tra 1 lan cuoi FULL_SHOP sau khi ItemDus het roi bay thang toi chu PT (bo Pass 1 emergency core scan, Step 4c mop-up scan khi tui thoang, ep Sort Round 0 khi con o 2x4, Step 5b finalScan va post-finalScan hover/sweep trong SellOnly, cache Pre-Flight doi xung 30s/45s sau FULL_SHOP cuoi; 0/46 ham khoa cung, 0 AF-01..AF-12, 2 vong review doc lap PASS, Test176).
