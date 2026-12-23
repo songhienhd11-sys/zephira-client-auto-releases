@@ -5,7 +5,7 @@ Kho phat hanh **chi chua bo cai 1-Click (`.exe`), goi cai lan dau (`.rar`) va ma
 - Tuyet doi **khong chua ma nguon**.
 - Tuyet doi **tach biet 100%** khoi nhanh phat hanh trinh duyet Chrome (`productId: "zephira-client-auto"`).
 
-## Phien ban hien tai (`stable`): `v4.0.63-b430`
+## Phien ban hien tai (`stable`): `v4.0.64-b431`
 - **Tai truc tiep 1-Click Setup (2.36 MB):** [`ZephiraClientAuto_Setup_1Click.exe`](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe)
-- **SHA-256 (Setup):** `5a96d30d41bc275f68f244777d8b95e762956f7ee788758bc45ee0b5756b8a15`
-- **Ghi chu:** v4.0.63 (Build 430) - DEVO-52 (Phuong an 1): Triet tieu hoan toan check V va quet hom do thua sau khi ban do ma van giu Sort gon 2 tui o FULL_SHOP (Navisko ban ngay kiem tra isNight truoc ScanBagsSummaryAsync + dong V sau quet dem; FULL_SHOP giu SortBothBagsAsync va tai su dung pre-sort summary + so o sau Sort khong quet lai Step 5b; DispatchKeyVAsync(true) chi dong hom chan race bam V bat lai; 0/46 ham khoa cung, 0 AF-01..AF-12, 2 vong review doc lap PASS, 177/177 tests + 30s soak PASS, Test177).
+- **SHA-256 (Setup):** `8cc18eafcf14d01d20fdf1243a47ed0c914bc70cf4766f3f5e6cf0bc1d0c3a4d`
+- **Ghi chu:** v4.0.64 (Build 431) - DEVO-53: Sua triet de loi den diem luu chua chinh xac & dung lau moi bat Auto gay die tab tren map field/Oasis (sua hep dung 3 ham + 1 bien trang thai, 0/46 ham khoa cung, 0 AF-01..AF-12, 2 vong review doc lap PASS, 178/178 tests + 3x30s soak PASS, Test178).
