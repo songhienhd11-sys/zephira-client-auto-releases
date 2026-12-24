@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.66",
-    "buildNumber":  433,
-    "versionBadge":  "v4.0.66 • Build 433",
+    "version":  "v4.0.67",
+    "buildNumber":  434,
+    "versionBadge":  "v4.0.67 • Build 434",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-24T18:17:36+07:00",
-    "sha256":  "3b41e07a8407f206a6c07fa6d0ca1cbd80b7ebd7fc21e30f10bc6a08ab6e92f1",
-    "sizeBytes":  2482688,
+    "releaseDate":  "2026-12-25T03:19:05+07:00",
+    "sha256":  "85411d545559a68440268b7e11dac30d8ad88aa099bcce0a26b26f7552e44352",
+    "sizeBytes":  2487296,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.66 (Build 433): DEVO-55 — Chi thang tam Dai bay Navisko ban dem, tu hoc tam xac minh \u0026 xoa vong mo mam quanh dai (2 vong review doc lap Gemini Logic + Astra Pham vi PASS 0C/0H/0M, 3x30s soak PASS): (1) Phep chieu 3D truc tiep BuildProjectDirectWarpgateCenterJs bo arriveDist=20.5u \u0026 v._faStuck, do 5 ban kinh thoang doc cung tia huong tam, bo vong +-22u \u0026 lui cung (-50,-56), bo qua GuideMap khi \u003c=140u kem 1 fallback GuideMap; (2) Loc marker portal xa \u003e180u ngay trong JS, tu hoc \u0026 tu xoa VerifiedPadCenter (ALREADY_OPEN \u003c=40u, sau khi xac nhan co icon); (3) Dong bo NextBagScanDueTick/VeChaiRetryCooldownUntilTick voi cooldown 25s va chong head-of-line blocking _veChaiHeavyQueue (Test180)."
+    "notes":  "v4.0.67 (Build 434): DEVO-56 — Sua triet de sot do khi Gui do (FieldTrash/ItemDus) va Ban do (VeChai ShopSell): (1) FieldTrash ep Sort Phase 4 sau chu ky dai/nhieu mon chong tin fastCells stale, retry bounce luoi ban khi NOT_FOUND + latch KeyE, mini-flush Phase 4 an toan xa not rac ket Mine; (2) ItemDus reopen .dst-panel 1 lan khi stall, nang lag retry len 4 kem backoff 3-10s ngoai lock chong HARD_ERR_ABORT bo lai 93-280 mon, loc thong bao tui day cu preClickNormMsg; (3) VeChai ShopSell doi bounce hover ra ngoai .hud-grid + chan tooltip lech loai thuoc/ky nang (khong chan nham trang bi hoi phuc VN), day stale tooltip vao bounce-nudge chong khoa nham rac, bit diem mu zero-rescan FULL_SHOP \u0026 bo sung MopUp 4c multi-fail (Test181)."
 }
