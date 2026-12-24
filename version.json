@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.65",
-    "buildNumber":  432,
-    "versionBadge":  "v4.0.65 • Build 432",
+    "version":  "v4.0.66",
+    "buildNumber":  433,
+    "versionBadge":  "v4.0.66 • Build 433",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-24T04:57:10+07:00",
-    "sha256":  "751c153f0d3a7138ee2da35cdef06549c783d5a1bfef0725ce71fa04570db589",
-    "sizeBytes":  2478080,
+    "releaseDate":  "2026-12-24T18:17:36+07:00",
+    "sha256":  "3b41e07a8407f206a6c07fa6d0ca1cbd80b7ebd7fc21e30f10bc6a08ab6e92f1",
+    "sizeBytes":  2482688,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.65 (Build 432, stable): ZephiraClientAuto cho Zephira World 1.2.0."
+    "notes":  "v4.0.66 (Build 433): DEVO-55 — Chi thang tam Dai bay Navisko ban dem, tu hoc tam xac minh \u0026 xoa vong mo mam quanh dai (2 vong review doc lap Gemini Logic + Astra Pham vi PASS 0C/0H/0M, 3x30s soak PASS): (1) Phep chieu 3D truc tiep BuildProjectDirectWarpgateCenterJs bo arriveDist=20.5u \u0026 v._faStuck, do 5 ban kinh thoang doc cung tia huong tam, bo vong +-22u \u0026 lui cung (-50,-56), bo qua GuideMap khi \u003c=140u kem 1 fallback GuideMap; (2) Loc marker portal xa \u003e180u ngay trong JS, tu hoc \u0026 tu xoa VerifiedPadCenter (ALREADY_OPEN \u003c=40u, sau khi xac nhan co icon); (3) Dong bo NextBagScanDueTick/VeChaiRetryCooldownUntilTick voi cooldown 25s va chong head-of-line blocking _veChaiHeavyQueue (Test180)."
 }
