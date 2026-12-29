@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.68",
-    "buildNumber":  440,
-    "versionBadge":  "v4.0.68 • Build 440",
+    "version":  "v4.0.69",
+    "buildNumber":  441,
+    "versionBadge":  "v4.0.69 • Build 441",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-27T11:06:47+07:00",
-    "sha256":  "caf263d3c774db37e03d653149bb624c237c5fd033a00b7137a7c41d8559cdb9",
-    "sizeBytes":  2489856,
+    "releaseDate":  "2026-12-29T11:21:30+07:00",
+    "sha256":  "a950d72ac0991ca319e10f831450a77dce4531e64441ca0790ce96508ae0b704",
+    "sizeBytes":  2496512,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.68 (Build 440): DEVO-57 - Fix duplicate Navisko Town Core (EC102) while already in town or mid-sell, while preserving excess EC102 right-click selling when shop is open. (1) BuildForbiddenCoreSellRegexJs blocks EC101-EC104 on normal sells, enforces domCd===wantCd, and aligns getComputedStyle/bg extraction across direct/hover/atomicProbe/runNextPrep; (2) EvaluatePostModeResetSellPrepGate re-gates shop/bag/overlays/hand-ghost/active-mode after ShopModeReset in both RightClickItemToSellAsync and HoverInspectEvaluateAndRightClickSellAsync; (3) RecallToTown and TryUseTownCore check town stage before closing modals/opening bag and fail-closed on blank DOM during scene transitions; (4) WalkToTownGrocery V1/V2 preserve valid town LiveMapName and retry blank DOM without fabricating preferredTownStage or triggering RecallToTown; (5) WalkToGroceryAndOpenVerifiedShopAsync adds ShouldSkipSameTownTransfer and preserves ApplyStandingOrFallbackTownCorePolicy. Verified 182/182 + 3x 30s soak + AF-01..AF-12 0 violations."
+    "notes":  "v4.0.69 (Build 441): Complete W0-W4 3P Modular Architecture Refactor (zero behavior change) - PtmPwebPcManager.cs 158,740 -\u003e 18 lines across 78 modular .cs files (max 8,120L, contracts \u003c= 748L), FieldTrashAuctionEngine.cs 18,549 -\u003e 5,633 lines, 5/5 LayerBoundaries enabled (0 violations), 46/46 symbolLocks verified (0-byte SHA-256 diff on all FROZEN methods), ZCA-GUARD V2.3 (42/42 PASS). Verified 185/185 + 30s hidden soak (minWdRafTicksPer2s=54) + AF-01..AF-12 0 violations."
 }
