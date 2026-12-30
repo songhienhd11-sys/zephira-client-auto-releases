@@ -1,11 +1,11 @@
-# ZephiraClientAuto - `stable` (`v4.0.70 • Build 442`)
+# ZephiraClientAuto - `stable` (`v4.0.71 • Build 443`)
 
 - **Product ID:** `zephira-client-auto`
 - **Channel:** `stable` (prerelease=`False`)
-- **Tag Release:** `v4.0.70-b442`
-- **Asset Setup 1-Click (2.39 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.70-b442](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.70-b442/ZephiraClientAuto_Setup_1Click.exe))
-- **Size Setup:** 2507776 bytes
-- **SHA-256 Setup:** `b24bff2c7b92cabde8fb77b7cdf2256bdb382173b350499c43f2eb2b4423cd08`
+- **Tag Release:** `v4.0.71-b443`
+- **Asset Setup 1-Click (2.46 MB):** `ZephiraClientAuto_Setup_1Click.exe` ([Tai ban v4.0.71-b443](https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/download/v4.0.71-b443/ZephiraClientAuto_Setup_1Click.exe))
+- **Size Setup:** 2578432 bytes
+- **SHA-256 Setup:** `54190c7e90cf6e4013bf75ea503dafc6a9a0800b3f8c5a9d81542e15ae328eed`
 
 ## Noi dung cap nhat
-v4.0.70 (Build 442): Packet 1 Ban do tai thanh dang dung & Dieu huong live + Packet 2 AUTO giu/mua cap loi du phong 1 EC102 (Navisko) + 1 EC104 (Pillai) (0/46 ham khoa cung, 0 AF-01..AF-12, 0 thay doi UI, Test189-Test190).
+v4.0.71 (Build 443, stable): ZephiraClientAuto cho Zephira World 1.2.0.
