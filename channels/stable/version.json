@@ -2,13 +2,13 @@
     "productId":  "zephira-client-auto",
     "channel":  "stable",
     "prerelease":  false,
-    "version":  "v4.0.73",
-    "buildNumber":  450,
-    "versionBadge":  "v4.0.73 • Build 450",
+    "version":  "v4.0.74",
+    "buildNumber":  451,
+    "versionBadge":  "v4.0.74 • Build 451",
     "clientRuntimeVersion":  "1.2.0",
-    "releaseDate":  "2026-12-31T11:10:05+07:00",
-    "sha256":  "36e823a30bb218d05e79916b4a764f5cc527c10ab7b0b54f387b7ded9308a912",
-    "sizeBytes":  2590208,
+    "releaseDate":  "2026-12-31T14:02:18+07:00",
+    "sha256":  "efe72e935b20f347d7cc114cfe25f45c141c7c89f6a2506cc1c904ac24afb389",
+    "sizeBytes":  2591744,
     "downloadUrl":  "https://github.com/songhienhd11-sys/zephira-client-auto-releases/releases/latest/download/ZephiraClientAuto_Setup_1Click.exe",
-    "notes":  "v4.0.73 (Build 450, stable): ZephiraClientAuto cho Zephira World 1.2.0."
+    "notes":  "v4.0.74 (Build 451, stable): ZephiraClientAuto cho Zephira World 1.2.0."
 }
